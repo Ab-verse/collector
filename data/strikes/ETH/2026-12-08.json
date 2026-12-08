@@ -1,0 +1,281 @@
+{
+  "currency": "ETH",
+  "picked_at_utc": "2026-12-08T14:47:18+00:00",
+  "spot_index": 1418.3,
+  "weekly": {
+    "expiry": "11DEC26",
+    "expiry_ts_ms": 1796976000000,
+    "atm_strike": 1420,
+    "strike_spacing": 50,
+    "n_strikes_each_side": 8,
+    "strikes": [
+      800,
+      1000,
+      1150,
+      1200,
+      1250,
+      1300,
+      1350,
+      1400,
+      1420,
+      1440,
+      1450,
+      1460,
+      1480,
+      1500,
+      1520,
+      1550,
+      1600
+    ],
+    "note": "weekly chain: 8 strikes each side",
+    "instruments": [
+      {
+        "strike": 800,
+        "offset": -8,
+        "C": "ETH-11DEC26-800-C",
+        "P": "ETH-11DEC26-800-P"
+      },
+      {
+        "strike": 1000,
+        "offset": -7,
+        "C": "ETH-11DEC26-1000-C",
+        "P": "ETH-11DEC26-1000-P"
+      },
+      {
+        "strike": 1150,
+        "offset": -6,
+        "C": "ETH-11DEC26-1150-C",
+        "P": "ETH-11DEC26-1150-P"
+      },
+      {
+        "strike": 1200,
+        "offset": -5,
+        "C": "ETH-11DEC26-1200-C",
+        "P": "ETH-11DEC26-1200-P"
+      },
+      {
+        "strike": 1250,
+        "offset": -4,
+        "C": "ETH-11DEC26-1250-C",
+        "P": "ETH-11DEC26-1250-P"
+      },
+      {
+        "strike": 1300,
+        "offset": -3,
+        "C": "ETH-11DEC26-1300-C",
+        "P": "ETH-11DEC26-1300-P"
+      },
+      {
+        "strike": 1350,
+        "offset": -2,
+        "C": "ETH-11DEC26-1350-C",
+        "P": "ETH-11DEC26-1350-P"
+      },
+      {
+        "strike": 1400,
+        "offset": -1,
+        "C": "ETH-11DEC26-1400-C",
+        "P": "ETH-11DEC26-1400-P"
+      },
+      {
+        "strike": 1420,
+        "offset": 0,
+        "C": "ETH-11DEC26-1420-C",
+        "P": "ETH-11DEC26-1420-P"
+      },
+      {
+        "strike": 1440,
+        "offset": 1,
+        "C": "ETH-11DEC26-1440-C",
+        "P": "ETH-11DEC26-1440-P"
+      },
+      {
+        "strike": 1450,
+        "offset": 2,
+        "C": "ETH-11DEC26-1450-C",
+        "P": "ETH-11DEC26-1450-P"
+      },
+      {
+        "strike": 1460,
+        "offset": 3,
+        "C": "ETH-11DEC26-1460-C",
+        "P": "ETH-11DEC26-1460-P"
+      },
+      {
+        "strike": 1480,
+        "offset": 4,
+        "C": "ETH-11DEC26-1480-C",
+        "P": "ETH-11DEC26-1480-P"
+      },
+      {
+        "strike": 1500,
+        "offset": 5,
+        "C": "ETH-11DEC26-1500-C",
+        "P": "ETH-11DEC26-1500-P"
+      },
+      {
+        "strike": 1520,
+        "offset": 6,
+        "C": "ETH-11DEC26-1520-C",
+        "P": "ETH-11DEC26-1520-P"
+      },
+      {
+        "strike": 1550,
+        "offset": 7,
+        "C": "ETH-11DEC26-1550-C",
+        "P": "ETH-11DEC26-1550-P"
+      },
+      {
+        "strike": 1600,
+        "offset": 8,
+        "C": "ETH-11DEC26-1600-C",
+        "P": "ETH-11DEC26-1600-P"
+      }
+    ]
+  },
+  "monthly": {
+    "expiry": "25DEC26",
+    "expiry_ts_ms": 1798185600000,
+    "atm_strike": 1400,
+    "strike_spacing": 100,
+    "n_strikes_each_side": 9,
+    "strikes": [
+      500,
+      700,
+      800,
+      1000,
+      1100,
+      1200,
+      1250,
+      1300,
+      1350,
+      1400,
+      1450,
+      1500,
+      1550,
+      1570,
+      1600,
+      1650,
+      1670,
+      1700,
+      1750
+    ],
+    "note": "WARN: monthly chain only has 9 strikes per side around ATM (wanted 20)",
+    "instruments": [
+      {
+        "strike": 500,
+        "offset": -9,
+        "C": "ETH-25DEC26-500-C",
+        "P": "ETH-25DEC26-500-P"
+      },
+      {
+        "strike": 700,
+        "offset": -8,
+        "C": "ETH-25DEC26-700-C",
+        "P": "ETH-25DEC26-700-P"
+      },
+      {
+        "strike": 800,
+        "offset": -7,
+        "C": "ETH-25DEC26-800-C",
+        "P": "ETH-25DEC26-800-P"
+      },
+      {
+        "strike": 1000,
+        "offset": -6,
+        "C": "ETH-25DEC26-1000-C",
+        "P": "ETH-25DEC26-1000-P"
+      },
+      {
+        "strike": 1100,
+        "offset": -5,
+        "C": "ETH-25DEC26-1100-C",
+        "P": "ETH-25DEC26-1100-P"
+      },
+      {
+        "strike": 1200,
+        "offset": -4,
+        "C": "ETH-25DEC26-1200-C",
+        "P": "ETH-25DEC26-1200-P"
+      },
+      {
+        "strike": 1250,
+        "offset": -3,
+        "C": "ETH-25DEC26-1250-C",
+        "P": "ETH-25DEC26-1250-P"
+      },
+      {
+        "strike": 1300,
+        "offset": -2,
+        "C": "ETH-25DEC26-1300-C",
+        "P": "ETH-25DEC26-1300-P"
+      },
+      {
+        "strike": 1350,
+        "offset": -1,
+        "C": "ETH-25DEC26-1350-C",
+        "P": "ETH-25DEC26-1350-P"
+      },
+      {
+        "strike": 1400,
+        "offset": 0,
+        "C": "ETH-25DEC26-1400-C",
+        "P": "ETH-25DEC26-1400-P"
+      },
+      {
+        "strike": 1450,
+        "offset": 1,
+        "C": "ETH-25DEC26-1450-C",
+        "P": "ETH-25DEC26-1450-P"
+      },
+      {
+        "strike": 1500,
+        "offset": 2,
+        "C": "ETH-25DEC26-1500-C",
+        "P": "ETH-25DEC26-1500-P"
+      },
+      {
+        "strike": 1550,
+        "offset": 3,
+        "C": "ETH-25DEC26-1550-C",
+        "P": "ETH-25DEC26-1550-P"
+      },
+      {
+        "strike": 1570,
+        "offset": 4,
+        "C": "ETH-25DEC26-1570-C",
+        "P": "ETH-25DEC26-1570-P"
+      },
+      {
+        "strike": 1600,
+        "offset": 5,
+        "C": "ETH-25DEC26-1600-C",
+        "P": "ETH-25DEC26-1600-P"
+      },
+      {
+        "strike": 1650,
+        "offset": 6,
+        "C": "ETH-25DEC26-1650-C",
+        "P": "ETH-25DEC26-1650-P"
+      },
+      {
+        "strike": 1670,
+        "offset": 7,
+        "C": "ETH-25DEC26-1670-C",
+        "P": "ETH-25DEC26-1670-P"
+      },
+      {
+        "strike": 1700,
+        "offset": 8,
+        "C": "ETH-25DEC26-1700-C",
+        "P": "ETH-25DEC26-1700-P"
+      },
+      {
+        "strike": 1750,
+        "offset": 9,
+        "C": "ETH-25DEC26-1750-C",
+        "P": "ETH-25DEC26-1750-P"
+      }
+    ]
+  }
+}
