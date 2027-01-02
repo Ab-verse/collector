@@ -1,0 +1,323 @@
+{
+  "currency": "ETH",
+  "picked_at_utc": "2027-01-02T10:42:48+00:00",
+  "spot_index": 1524.57,
+  "weekly": {
+    "expiry": "8JAN27",
+    "expiry_ts_ms": 1799395200000,
+    "atm_strike": 1520,
+    "strike_spacing": 50,
+    "n_strikes_each_side": 8,
+    "strikes": [
+      1100,
+      1200,
+      1300,
+      1350,
+      1400,
+      1420,
+      1450,
+      1500,
+      1520,
+      1550,
+      1600,
+      1650,
+      1700,
+      1750,
+      1800,
+      1900,
+      2000
+    ],
+    "note": "weekly chain: 8 strikes each side",
+    "instruments": [
+      {
+        "strike": 1100,
+        "offset": -8,
+        "C": "ETH-8JAN27-1100-C",
+        "P": "ETH-8JAN27-1100-P"
+      },
+      {
+        "strike": 1200,
+        "offset": -7,
+        "C": "ETH-8JAN27-1200-C",
+        "P": "ETH-8JAN27-1200-P"
+      },
+      {
+        "strike": 1300,
+        "offset": -6,
+        "C": "ETH-8JAN27-1300-C",
+        "P": "ETH-8JAN27-1300-P"
+      },
+      {
+        "strike": 1350,
+        "offset": -5,
+        "C": "ETH-8JAN27-1350-C",
+        "P": "ETH-8JAN27-1350-P"
+      },
+      {
+        "strike": 1400,
+        "offset": -4,
+        "C": "ETH-8JAN27-1400-C",
+        "P": "ETH-8JAN27-1400-P"
+      },
+      {
+        "strike": 1420,
+        "offset": -3,
+        "C": "ETH-8JAN27-1420-C",
+        "P": "ETH-8JAN27-1420-P"
+      },
+      {
+        "strike": 1450,
+        "offset": -2,
+        "C": "ETH-8JAN27-1450-C",
+        "P": "ETH-8JAN27-1450-P"
+      },
+      {
+        "strike": 1500,
+        "offset": -1,
+        "C": "ETH-8JAN27-1500-C",
+        "P": "ETH-8JAN27-1500-P"
+      },
+      {
+        "strike": 1520,
+        "offset": 0,
+        "C": "ETH-8JAN27-1520-C",
+        "P": "ETH-8JAN27-1520-P"
+      },
+      {
+        "strike": 1550,
+        "offset": 1,
+        "C": "ETH-8JAN27-1550-C",
+        "P": "ETH-8JAN27-1550-P"
+      },
+      {
+        "strike": 1600,
+        "offset": 2,
+        "C": "ETH-8JAN27-1600-C",
+        "P": "ETH-8JAN27-1600-P"
+      },
+      {
+        "strike": 1650,
+        "offset": 3,
+        "C": "ETH-8JAN27-1650-C",
+        "P": "ETH-8JAN27-1650-P"
+      },
+      {
+        "strike": 1700,
+        "offset": 4,
+        "C": "ETH-8JAN27-1700-C",
+        "P": "ETH-8JAN27-1700-P"
+      },
+      {
+        "strike": 1750,
+        "offset": 5,
+        "C": "ETH-8JAN27-1750-C",
+        "P": "ETH-8JAN27-1750-P"
+      },
+      {
+        "strike": 1800,
+        "offset": 6,
+        "C": "ETH-8JAN27-1800-C",
+        "P": "ETH-8JAN27-1800-P"
+      },
+      {
+        "strike": 1900,
+        "offset": 7,
+        "C": "ETH-8JAN27-1900-C",
+        "P": "ETH-8JAN27-1900-P"
+      },
+      {
+        "strike": 2000,
+        "offset": 8,
+        "C": "ETH-8JAN27-2000-C",
+        "P": "ETH-8JAN27-2000-P"
+      }
+    ]
+  },
+  "monthly": {
+    "expiry": "29JAN27",
+    "expiry_ts_ms": 1801209600000,
+    "atm_strike": 1500,
+    "strike_spacing": 50,
+    "n_strikes_each_side": 12,
+    "strikes": [
+      500,
+      700,
+      850,
+      950,
+      1000,
+      1100,
+      1200,
+      1250,
+      1300,
+      1350,
+      1400,
+      1450,
+      1500,
+      1550,
+      1600,
+      1650,
+      1700,
+      1750,
+      1800,
+      1850,
+      1900,
+      1950,
+      2000,
+      2050,
+      2100
+    ],
+    "note": "WARN: monthly chain only has 12 strikes per side around ATM (wanted 20)",
+    "instruments": [
+      {
+        "strike": 500,
+        "offset": -12,
+        "C": "ETH-29JAN27-500-C",
+        "P": "ETH-29JAN27-500-P"
+      },
+      {
+        "strike": 700,
+        "offset": -11,
+        "C": "ETH-29JAN27-700-C",
+        "P": "ETH-29JAN27-700-P"
+      },
+      {
+        "strike": 850,
+        "offset": -10,
+        "C": "ETH-29JAN27-850-C",
+        "P": "ETH-29JAN27-850-P"
+      },
+      {
+        "strike": 950,
+        "offset": -9,
+        "C": "ETH-29JAN27-950-C",
+        "P": "ETH-29JAN27-950-P"
+      },
+      {
+        "strike": 1000,
+        "offset": -8,
+        "C": "ETH-29JAN27-1000-C",
+        "P": "ETH-29JAN27-1000-P"
+      },
+      {
+        "strike": 1100,
+        "offset": -7,
+        "C": "ETH-29JAN27-1100-C",
+        "P": "ETH-29JAN27-1100-P"
+      },
+      {
+        "strike": 1200,
+        "offset": -6,
+        "C": "ETH-29JAN27-1200-C",
+        "P": "ETH-29JAN27-1200-P"
+      },
+      {
+        "strike": 1250,
+        "offset": -5,
+        "C": "ETH-29JAN27-1250-C",
+        "P": "ETH-29JAN27-1250-P"
+      },
+      {
+        "strike": 1300,
+        "offset": -4,
+        "C": "ETH-29JAN27-1300-C",
+        "P": "ETH-29JAN27-1300-P"
+      },
+      {
+        "strike": 1350,
+        "offset": -3,
+        "C": "ETH-29JAN27-1350-C",
+        "P": "ETH-29JAN27-1350-P"
+      },
+      {
+        "strike": 1400,
+        "offset": -2,
+        "C": "ETH-29JAN27-1400-C",
+        "P": "ETH-29JAN27-1400-P"
+      },
+      {
+        "strike": 1450,
+        "offset": -1,
+        "C": "ETH-29JAN27-1450-C",
+        "P": "ETH-29JAN27-1450-P"
+      },
+      {
+        "strike": 1500,
+        "offset": 0,
+        "C": "ETH-29JAN27-1500-C",
+        "P": "ETH-29JAN27-1500-P"
+      },
+      {
+        "strike": 1550,
+        "offset": 1,
+        "C": "ETH-29JAN27-1550-C",
+        "P": "ETH-29JAN27-1550-P"
+      },
+      {
+        "strike": 1600,
+        "offset": 2,
+        "C": "ETH-29JAN27-1600-C",
+        "P": "ETH-29JAN27-1600-P"
+      },
+      {
+        "strike": 1650,
+        "offset": 3,
+        "C": "ETH-29JAN27-1650-C",
+        "P": "ETH-29JAN27-1650-P"
+      },
+      {
+        "strike": 1700,
+        "offset": 4,
+        "C": "ETH-29JAN27-1700-C",
+        "P": "ETH-29JAN27-1700-P"
+      },
+      {
+        "strike": 1750,
+        "offset": 5,
+        "C": "ETH-29JAN27-1750-C",
+        "P": "ETH-29JAN27-1750-P"
+      },
+      {
+        "strike": 1800,
+        "offset": 6,
+        "C": "ETH-29JAN27-1800-C",
+        "P": "ETH-29JAN27-1800-P"
+      },
+      {
+        "strike": 1850,
+        "offset": 7,
+        "C": "ETH-29JAN27-1850-C",
+        "P": "ETH-29JAN27-1850-P"
+      },
+      {
+        "strike": 1900,
+        "offset": 8,
+        "C": "ETH-29JAN27-1900-C",
+        "P": "ETH-29JAN27-1900-P"
+      },
+      {
+        "strike": 1950,
+        "offset": 9,
+        "C": "ETH-29JAN27-1950-C",
+        "P": "ETH-29JAN27-1950-P"
+      },
+      {
+        "strike": 2000,
+        "offset": 10,
+        "C": "ETH-29JAN27-2000-C",
+        "P": "ETH-29JAN27-2000-P"
+      },
+      {
+        "strike": 2050,
+        "offset": 11,
+        "C": "ETH-29JAN27-2050-C",
+        "P": "ETH-29JAN27-2050-P"
+      },
+      {
+        "strike": 2100,
+        "offset": 12,
+        "C": "ETH-29JAN27-2100-C",
+        "P": "ETH-29JAN27-2100-P"
+      }
+    ]
+  }
+}
